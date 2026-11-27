@@ -58,7 +58,7 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 </p>
 
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BrunoSBelli)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight)
 
 ---
 
