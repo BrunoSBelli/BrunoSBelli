@@ -57,6 +57,9 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" title="Angular" height="45"/>
 </p>
 
+
+![Top Langs](https://vercel.app)
+
 ---
 
 ## 📌 Projetos em destaque
