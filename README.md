@@ -58,7 +58,8 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 </p>
 
 
-![Top Langs](https://vercel.app)
+- https://github-readme-stats.vercel.app/api?username=octocat&theme=radical
++ https://github-stats-extended.vercel.app/api?username=octocat&theme=radical
 
 ---
 
