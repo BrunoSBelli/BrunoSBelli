@@ -58,8 +58,7 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 </p>
 
 
-- https://github-readme-stats.vercel.app/api?username=octocat&theme=radical
-+ https://github-stats-extended.vercel.app/api?username=octocat&theme=radical
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=BrunoSBelli)](https://github.com/stats-organization/github-stats-extended)
 
 ---
 
