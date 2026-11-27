@@ -60,6 +60,8 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=BrunoSBelli&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=BrunoSBelli&theme=tokyonight)
+
 ---
 
 ## 📌 Projetos em destaque
