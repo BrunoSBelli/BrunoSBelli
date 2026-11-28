@@ -61,11 +61,11 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 
 <div align="center">
   <a href="https://github.com/BrunoSBelli">
-    <img height="250em" src="https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight"/>
+    <img height="200em" src="https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight"/>
   </a>
   &emsp;&emsp;&emsp;
   <a href="https://github.com/BrunoSBelli">
-    <img height="250em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BrunoSBelli&theme=tokyonight"/>
+    <img height="200em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BrunoSBelli&theme=tokyonight"/>
   </a>
 </div>
 
