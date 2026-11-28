@@ -55,14 +55,17 @@ Sou apaixonado por desenvolvimento de software, arquitetura de sistemas e resolu
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" title="Angular" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" tittle="React"  height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" tittle="TypeScript"  height="45"/>
 </p>
 
 <div align="center">
   <a href="https://github.com/BrunoSBelli">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight"/>
+    <img height="250em" src="https://github-stats-extended.vercel.app/api?username=BrunoSBelli&show_icons=true&include_all_commits=true&theme=tokyonight"/>
   </a>
+  &emsp;&emsp;&emsp;
   <a href="https://github.com/BrunoSBelli">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BrunoSBelli&theme=tokyonight"/>
+    <img height="250em" src="https://github-stats-extended.vercel.app/api/top-langs?username=BrunoSBelli&theme=tokyonight"/>
   </a>
 </div>
 
